@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 28, 2026 at 12:43 PM
+-- Generation Time: Dec 28, 2026 at 01:03 PM
 -- Server version: 10.11.20-MariaDB
 -- PHP Version: 8.6.1
 
@@ -42,16 +42,16 @@ CREATE TABLE `barang` (
 --
 
 INSERT INTO `barang` (`id`, `kategori_id`, `nama`, `stok`, `foto`) VALUES
-(1, 1, 'Laptop', 5, NULL),
-(2, 1, 'Proyektor', 3, NULL),
-(3, 1, 'Mouse Wireless', 15, NULL),
-(4, 1, 'Keyboard', 10, NULL),
-(5, 1, 'Printer', 0, NULL),
-(6, 2, 'Pulpen', 50, NULL),
-(7, 2, 'Buku Tulis', 40, NULL),
-(8, 2, 'Spidol Papan Tulis', 24, NULL),
-(9, 2, 'Penghapus', 30, NULL),
-(10, 2, 'Stapler', 8, NULL);
+(1, 1, 'Laptop', 5, '439684b2384bf971.jpg'),
+(2, 1, 'Proyektor', 3, '9c36c289b13c399e.jpg'),
+(3, 1, 'Mouse Wireless', 15, 'd5de6ff4a7e08471.jpg'),
+(4, 1, 'Keyboard', 10, '49ea307c42307562.jpg'),
+(5, 1, 'Printer', 0, 'f29ff801cdcad54c.jpg'),
+(6, 2, 'Pulpen', 50, '41c82d4c2650d25a.jpg'),
+(7, 2, 'Buku Tulis', 40, 'b13e7acc32de706c.jpg'),
+(8, 2, 'Spidol Papan Tulis', 24, '3c31b2591a32ebb8.jpg'),
+(9, 2, 'Penghapus', 30, 'b52f8e6f6a02d0c4.jpg'),
+(10, 2, 'Stapler', 8, '39fa24dc68f28528.jpg');
 
 -- --------------------------------------------------------
 
